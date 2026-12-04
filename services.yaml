@@ -1,0 +1,5 @@
+# MboaChop service catalogue -- Lab 3, milestone M1.
+# One entry per service, six keys each (lab manual, section 3.1):
+#   name, owner, style (rest | graphql | external), owns-tables, provides-endpoints, depends-on
+# Check it with:  python3 validate_services.py   (or: make validate)
+services: []

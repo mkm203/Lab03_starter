@@ -1,0 +1,208 @@
+[
+  {
+    "id": "c0179be2-e631-5719-aa93-d6b2389c37b9",
+    "type": "Meal",
+    "name": "Ndolè plantain",
+    "priceFcfa": 1500,
+    "vendor_id": "7c737e75-653f-5210-b357-ab642d777bf6",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "portion": "SINGLE",
+    "ingredients": [
+      {
+        "ingredient_id": "61c65c82-50d0-517b-9c7e-51511df29614",
+        "quantity": 0.2,
+        "unit": "KILOGRAM"
+      },
+      {
+        "ingredient_id": "027aebed-b8bb-5ce9-b5ca-8347e1cbb083",
+        "quantity": 0.1,
+        "unit": "KILOGRAM"
+      },
+      {
+        "ingredient_id": "78bbcf49-e42d-5f5f-8c7e-1e013b3c5d95",
+        "quantity": 2,
+        "unit": "PIECE"
+      }
+    ],
+    "spicy": true,
+    "servedHot": true
+  },
+  {
+    "id": "80be678c-70d9-5aa5-bf08-fc87eb8c0443",
+    "type": "Meal",
+    "name": "Poulet DG",
+    "priceFcfa": 3500,
+    "vendor_id": "5105fb95-fd81-5b5e-8058-dc56fc1d7546",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "portion": "DOUBLE",
+    "ingredients": [
+      {
+        "ingredient_id": "5ecb0edb-2480-59f4-9b9f-ac6b4363ae54",
+        "quantity": 0.5,
+        "unit": "KILOGRAM"
+      },
+      {
+        "ingredient_id": "78bbcf49-e42d-5f5f-8c7e-1e013b3c5d95",
+        "quantity": 3,
+        "unit": "PIECE"
+      }
+    ],
+    "spicy": false,
+    "servedHot": true
+  },
+  {
+    "id": "997379ed-830b-5a58-9ea8-03c60a713afe",
+    "type": "Meal",
+    "name": "Eru et water-fufu",
+    "priceFcfa": 1200,
+    "vendor_id": "7c737e75-653f-5210-b357-ab642d777bf6",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "portion": "SINGLE",
+    "ingredients": [
+      {
+        "ingredient_id": "efa31eff-385b-539c-99b0-e134ae902cb3",
+        "quantity": 0.15,
+        "unit": "KILOGRAM"
+      }
+    ],
+    "spicy": true,
+    "servedHot": true
+  },
+  {
+    "id": "f0179296-aacb-511a-8021-8854637c4232",
+    "type": "Meal",
+    "name": "Koki et plantain",
+    "priceFcfa": 800,
+    "vendor_id": "7c737e75-653f-5210-b357-ab642d777bf6",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "portion": "SINGLE",
+    "ingredients": [
+      {
+        "ingredient_id": "8e4f3d7f-907d-54b2-9ce6-fa23ab8c9e4b",
+        "quantity": 0.2,
+        "unit": "KILOGRAM"
+      },
+      {
+        "ingredient_id": "78bbcf49-e42d-5f5f-8c7e-1e013b3c5d95",
+        "quantity": 1,
+        "unit": "PIECE"
+      }
+    ],
+    "spicy": false,
+    "servedHot": true
+  },
+  {
+    "id": "ddf5705c-6d4a-57ba-9b79-815681850fa0",
+    "type": "Meal",
+    "name": "Beignets-haricot-bouillie",
+    "priceFcfa": 500,
+    "vendor_id": "7c737e75-653f-5210-b357-ab642d777bf6",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "portion": "SINGLE",
+    "ingredients": [
+      {
+        "ingredient_id": "8e4f3d7f-907d-54b2-9ce6-fa23ab8c9e4b",
+        "quantity": 0.1,
+        "unit": "KILOGRAM"
+      }
+    ],
+    "spicy": false,
+    "servedHot": true
+  },
+  {
+    "id": "4da11d06-a2e6-5f3d-90c1-453d1294c840",
+    "type": "Meal",
+    "name": "Poisson braisé et miondo",
+    "priceFcfa": 6000,
+    "vendor_id": "5105fb95-fd81-5b5e-8058-dc56fc1d7546",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "portion": "FAMILY",
+    "ingredients": [
+      {
+        "ingredient_id": "78bbcf49-e42d-5f5f-8c7e-1e013b3c5d95",
+        "quantity": 2,
+        "unit": "PIECE"
+      }
+    ],
+    "spicy": true,
+    "servedHot": true
+  },
+  {
+    "id": "a0f14a51-3836-513c-9ff8-6a4d2a0ca5d0",
+    "type": "Produce",
+    "name": "Régime de plantain",
+    "priceFcfa": 2500,
+    "vendor_id": "56083e36-597c-57f3-a306-be1551638285",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "unit": "BUNCH",
+    "origin": "Njombé",
+    "organic": false
+  },
+  {
+    "id": "b0a29769-49bb-55f0-ba25-71bc912cf8d2",
+    "type": "Produce",
+    "name": "Tomates",
+    "priceFcfa": 900,
+    "vendor_id": "56083e36-597c-57f3-a306-be1551638285",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "unit": "KILOGRAM",
+    "origin": "Foumbot",
+    "organic": false
+  },
+  {
+    "id": "ea2f6082-e5a4-5f12-9731-2d5ef06694f7",
+    "type": "Produce",
+    "name": "Piment",
+    "priceFcfa": 300,
+    "vendor_id": "56083e36-597c-57f3-a306-be1551638285",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "unit": "BASKET",
+    "origin": "Penja",
+    "organic": true
+  },
+  {
+    "id": "7c25c9f0-fbb7-540e-b428-1ac69042adb9",
+    "type": "Produce",
+    "name": "Huile d'arachide",
+    "priceFcfa": 1800,
+    "vendor_id": "56083e36-597c-57f3-a306-be1551638285",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "unit": "LITRE",
+    "origin": null,
+    "organic": false
+  },
+  {
+    "id": "602c44c6-a7c1-5685-9956-79efb8511a05",
+    "type": "Produce",
+    "name": "Viande de bœuf",
+    "priceFcfa": 4500,
+    "vendor_id": "5fa92685-61b5-5403-841a-1e0c6fc8bba2",
+    "available": true,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "unit": "KILOGRAM",
+    "origin": null,
+    "organic": false
+  },
+  {
+    "id": "bb130fbd-ac32-567d-9d0d-c5818603461c",
+    "type": "Produce",
+    "name": "Bar frais",
+    "priceFcfa": 3500,
+    "vendor_id": "1d5dd921-dc5f-5a5d-980c-a443729ab6cc",
+    "available": false,
+    "lastUpdated": "2026-10-05T07:30:00Z",
+    "unit": "KILOGRAM",
+    "origin": "Youpwe",
+    "organic": false
+  }
+]

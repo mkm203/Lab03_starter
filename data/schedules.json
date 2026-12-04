@@ -1,0 +1,48 @@
+[
+  {
+    "id": "be023c25-6003-5fc9-999e-c6772d066bc1",
+    "created": "2026-10-05T07:41:00Z",
+    "status": "pending",
+    "order_id": "92907a75-96a5-5f0a-9a87-584017c3f93d",
+    "vendor_id": "5105fb95-fd81-5b5e-8058-dc56fc1d7546",
+    "items": [
+      {
+        "product_id": "80be678c-70d9-5aa5-bf08-fc87eb8c0443",
+        "quantity": 1
+      }
+    ],
+    "scheduled_for": "2026-10-05T11:00:00Z"
+  },
+  {
+    "id": "7dc7623f-1772-524b-b2da-8ae1cc5cac65",
+    "created": "2026-10-05T08:06:00Z",
+    "status": "preparing",
+    "order_id": "5a21a138-63f7-53c4-bdad-49047e8cc742",
+    "vendor_id": "56083e36-597c-57f3-a306-be1551638285",
+    "items": [
+      {
+        "product_id": "b0a29769-49bb-55f0-ba25-71bc912cf8d2",
+        "quantity": 3
+      },
+      {
+        "product_id": "ea2f6082-e5a4-5f12-9731-2d5ef06694f7",
+        "quantity": 1
+      }
+    ],
+    "scheduled_for": "2026-10-05T08:06:00Z"
+  },
+  {
+    "id": "9d6b12f4-df7d-517a-9f06-3e40dd146bbf",
+    "created": "2026-10-05T08:21:00Z",
+    "status": "collected",
+    "order_id": "21dda6b1-1d2f-5a7b-86f7-4ada790da37b",
+    "vendor_id": "7c737e75-653f-5210-b357-ab642d777bf6",
+    "items": [
+      {
+        "product_id": "997379ed-830b-5a58-9ea8-03c60a713afe",
+        "quantity": 4
+      }
+    ],
+    "scheduled_for": "2026-10-05T08:21:00Z"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "a81e1a66-05c9-5a46-902c-5bfc40cc2806",
+    "user_id": "13dbcebf-8c2a-5311-90f6-904e361c7303",
+    "created": "2026-10-05T07:31:00Z",
+    "status": "created",
+    "items": [
+      {
+        "product_id": "c0179be2-e631-5719-aa93-d6b2389c37b9",
+        "quantity": 2,
+        "note": "sans piment"
+      },
+      {
+        "product_id": "a0f14a51-3836-513c-9ff8-6a4d2a0ca5d0",
+        "quantity": 1
+      }
+    ],
+    "delivery": {
+      "quarter": "Bonamoussadi",
+      "landmark": "derrière le lycée, portail vert",
+      "phone": "600123456"
+    }
+  },
+  {
+    "id": "92907a75-96a5-5f0a-9a87-584017c3f93d",
+    "user_id": "edf91a2c-f00e-5c18-9084-702ab219d8cd",
+    "created": "2026-10-05T07:40:00Z",
+    "status": "paid",
+    "items": [
+      {
+        "product_id": "80be678c-70d9-5aa5-bf08-fc87eb8c0443",
+        "quantity": 1
+      }
+    ],
+    "delivery": {
+      "quarter": "Akwa Nord",
+      "landmark": "immeuble bleu face à la station",
+      "phone": "600654321"
+    }
+  },
+  {
+    "id": "5a21a138-63f7-53c4-bdad-49047e8cc742",
+    "user_id": "f01dc923-a2a2-57b8-9176-f20db5f82fb8",
+    "created": "2026-10-05T08:05:00Z",
+    "status": "progress",
+    "items": [
+      {
+        "product_id": "b0a29769-49bb-55f0-ba25-71bc912cf8d2",
+        "quantity": 3
+      },
+      {
+        "product_id": "ea2f6082-e5a4-5f12-9731-2d5ef06694f7",
+        "quantity": 1
+      }
+    ],
+    "delivery": {
+      "quarter": "Bonabéri",
+      "landmark": "après le pont, 2e rue à gauche",
+      "phone": "600222333"
+    }
+  },
+  {
+    "id": "21dda6b1-1d2f-5a7b-86f7-4ada790da37b",
+    "user_id": "aa58555b-8226-5f68-8ad8-49517e7159c8",
+    "created": "2026-10-05T08:20:00Z",
+    "status": "dispatched",
+    "items": [
+      {
+        "product_id": "997379ed-830b-5a58-9ea8-03c60a713afe",
+        "quantity": 4,
+        "note": "bien chaud"
+      }
+    ],
+    "delivery": {
+      "quarter": "Deïdo",
+      "landmark": "carrefour Ancien Dalip, maison jaune",
+      "phone": "600444555"
+    }
+  },
+  {
+    "id": "1de370df-6298-5ef9-b548-86f405c61101",
+    "user_id": "56be4f3e-5ac7-5919-a01c-dce0df63d022",
+    "created": "2026-10-04T19:10:00Z",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": "4da11d06-a2e6-5f3d-90c1-453d1294c840",
+        "quantity": 1
+      }
+    ],
+    "delivery": {
+      "quarter": "Logpom",
+      "landmark": "entrée du quartier, boutique Moyo",
+      "phone": "600111222"
+    }
+  },
+  {
+    "id": "9842b2bb-b408-52b8-8367-fccd81f68ad3",
+    "user_id": "13dbcebf-8c2a-5311-90f6-904e361c7303",
+    "created": "2026-10-04T12:00:00Z",
+    "status": "cancelled",
+    "items": [
+      {
+        "product_id": "f0179296-aacb-511a-8021-8854637c4232",
+        "quantity": 2
+      }
+    ],
+    "delivery": {
+      "quarter": "Bonamoussadi",
+      "landmark": "derrière le lycée, portail vert",
+      "phone": "600123456"
+    }
+  }
+]
